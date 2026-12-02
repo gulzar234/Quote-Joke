@@ -70,4 +70,4 @@ python -m http.server 8000
 Макет повторяет Figma-дизайн: https://www.figma.com/design/bCctTIFzXrpKGOfrEHT555/Untitled?node-id=0-1&t=8VxgiGGMr4WpDb5o-1
 ## Автор
 
-Абдыназарова Гульзар, итоговый проект
+Абдыназарова Гульзар
