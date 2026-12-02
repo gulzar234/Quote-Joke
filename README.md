@@ -39,8 +39,7 @@
 ## Установка
 
 ```bash
-git clone https://github.com/<ваш-логин>/<ваш-репозиторий>.git
-cd <ваш-репозиторий>
+git clone (https://github.com/gulzar234/Quote-Joke.git)
 ```
 
 ## Запуск
