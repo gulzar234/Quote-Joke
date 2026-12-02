@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quote & Joke Generator</title>
+  <link rel="icon" type="image/png" href="https://img.icons8.com/?size=100&id=hhcyZHgO5ZQa&format=png&color=000000" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Quote &amp; Joke Generator</h1>
+      <p class="subtitle">Pick a mode and get something new with one click.</p>
+    </header>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" id="tab-quote" role="tab" aria-selected="true" data-mode="quote">Quotes</button>
+      <button class="tab" id="tab-joke" role="tab" aria-selected="false" data-mode="joke">Jokes</button>
+    </div>
+
+    <section class="card" aria-live="polite">
+      <div id="loader" class="loader hidden" aria-label="Loading"></div>
+      <p id="text" class="text">Press “Generate” to begin.</p>
+      <p id="author" class="author"></p>
+      <p id="error" class="error hidden"></p>
+    </section>
+
+    <div class="actions">
+      <button id="generate" class="btn primary">Generate</button>
+      <button id="copy" class="btn">Copy</button>
+      <button id="favorite" class="btn">★ Save</button>
+    </div>
+
+    <section class="favorites">
+      <div class="fav-head">
+        <h2>Favorites</h2>
+        <button id="clear" class="link-btn">Clear all</button>
+      </div>
+      <ul id="fav-list"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
