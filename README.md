@@ -44,15 +44,7 @@ git clone (https://github.com/gulzar234/Quote-Joke.git)
 
 ## Запуск
 
-Вариант 1: откройте файл `index.html` в браузере.
-
-Вариант 2 (рекомендуется): запустите локальный сервер.
-
-```bash
-# Python
-python -m http.server 8000
-# затем откройте http://localhost:8000
-```
+Oткройте файл `index.html` в браузере.
 
 Для работы API нужен доступ в интернет.
 
