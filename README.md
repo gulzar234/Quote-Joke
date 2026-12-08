@@ -58,6 +58,10 @@ Oткройте файл `index.html` в браузере.
 ## Дизайн
 
 Макет повторяет Figma-дизайн: https://www.figma.com/design/bCctTIFzXrpKGOfrEHT555/Untitled?node-id=0-1&t=8VxgiGGMr4WpDb5o-1
+
+## Презентация
+https://canva.link/r5tnem2inz0lz7l
+
 ## Автор
 
 Абдыназарова Гульзар
